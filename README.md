@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/header.svg" alt="Sonu Raj – Flutter Developer, Mobile Engineer, Open Source Author" width="100%"/>
+  <img src="./header.svg" alt="Sonu Raj – Flutter Developer, Mobile Engineer, Open Source Author" width="100%"/>
 </p>
 
 <h3 align="center">I build production Flutter apps for fintech, retail and enterprise teams, and open-source tools for the developers who ship them.</h3>
@@ -242,5 +242,5 @@ I'm open to Flutter and mobile engineering roles, collaborations and open-source
 </p>
 
 <p align="center">
-  <img src="./assets/footer.svg" alt="" width="100%"/>
+  <img src="./footer.svg" alt="" width="100%"/>
 </p>
