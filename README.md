@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:667eea,50:764ba2,100:f093fb&height=180&section=header&text=Sonu%20Raj&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Flutter%20Developer%20%7C%20Mobile%20Engineer%20%7C%20Open%20Source%20Author&descAlignY=55&descSize=16" alt="Sonu Raj – Flutter Developer"/>
+  <img src="./assets/header.svg" alt="Sonu Raj – Flutter Developer, Mobile Engineer, Open Source Author" width="100%"/>
 </p>
 
 <h3 align="center">I build production Flutter apps for fintech, retail and enterprise teams, and open-source tools for the developers who ship them.</h3>
@@ -186,7 +186,18 @@ flutter pub add netoscope
 ## 🛠️ Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=flutter,dart,firebase,swift,python,react,typescript,javascript,html,css,git,github,figma&perline=13" alt="Tech stack icons"/>
+  <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter"/>
+  <img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white" alt="Dart"/>
+  <img src="https://img.shields.io/badge/Firebase-DD2C00?style=flat-square&logo=firebase&logoColor=white" alt="Firebase"/>
+  <img src="https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white" alt="Swift"/>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
+  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React"/>
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"/>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript"/>
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git"/>
+  <img src="https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white" alt="Jenkins"/>
+  <img src="https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white" alt="Postman"/>
+  <img src="https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white" alt="Figma"/>
 </p>
 
 | Area | Tools |
@@ -206,11 +217,6 @@ flutter pub add netoscope
 ---
 
 ## 📊 GitHub Activity
-
-<p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=sonuraj909&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=764ba2&icon_color=667eea&text_color=ffffff" alt="GitHub stats"/>
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sonuraj909&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=764ba2&text_color=ffffff" alt="Top languages"/>
-</p>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=sonuraj909&theme=tokyonight&hide_border=true&background=0D1117&ring=764ba2&fire=f093fb&currStreakLabel=667eea" alt="GitHub streak"/>
@@ -236,5 +242,5 @@ I'm open to Flutter and mobile engineering roles, collaborations and open-source
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:667eea,50:764ba2,100:f093fb&height=100&section=footer" alt=""/>
+  <img src="./assets/footer.svg" alt="" width="100%"/>
 </p>

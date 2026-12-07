@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Sonu Raj – Flutter Developer and Mobile Engineer">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1117"/>
+      <stop offset="0.55" stop-color="#17132f"/>
+      <stop offset="1" stop-color="#2a1646"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#667eea"/>
+      <stop offset="0.5" stop-color="#9f7aea"/>
+      <stop offset="1" stop-color="#f093fb"/>
+    </linearGradient>
+    <linearGradient id="phone" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#667eea"/>
+      <stop offset="1" stop-color="#f093fb"/>
+    </linearGradient>
+    <filter id="blur" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="60"/>
+    </filter>
+    <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#ffffff" opacity="0.07"/>
+    </pattern>
+    <clipPath id="card"><rect width="1200" height="320" rx="20"/></clipPath>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+      .blob1 { animation: drift1 14s ease-in-out infinite alternate; }
+      .blob2 { animation: drift2 18s ease-in-out infinite alternate; }
+      .row { animation: rowIn 6s ease-out infinite backwards; }
+      .r2 { animation-delay: .5s; } .r3 { animation-delay: 1s; } .r4 { animation-delay: 1.5s; } .r5 { animation-delay: 2s; }
+      .pulse { animation: pulse 2s ease-in-out infinite; }
+      @keyframes drift1 { from { transform: translate(0,0); } to { transform: translate(60px,30px); } }
+      @keyframes drift2 { from { transform: translate(0,0); } to { transform: translate(-70px,-25px); } }
+      @keyframes rowIn { 0% { opacity: 0; transform: translateY(6px); } 8%, 90% { opacity: 1; transform: translateY(0); } 100% { opacity: 0; } }
+      @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: .35; } }
+    </style>
+  </defs>
+
+  <g clip-path="url(#card)">
+    <rect width="1200" height="320" fill="url(#bg)"/>
+    <circle class="blob1" cx="180" cy="40" r="150" fill="#667eea" opacity="0.38" filter="url(#blur)"/>
+    <circle class="blob2" cx="1050" cy="290" r="170" fill="#f093fb" opacity="0.30" filter="url(#blur)"/>
+    <rect width="1200" height="320" fill="url(#dots)"/>
+
+    <!-- left: identity -->
+    <g class="sans">
+      <rect x="64" y="52" width="250" height="30" rx="15" fill="#ffffff" fill-opacity="0.06" stroke="#ffffff" stroke-opacity="0.14"/>
+      <circle class="pulse" cx="82" cy="67" r="4.5" fill="#4ade80"/>
+      <text x="96" y="72" font-size="13" font-weight="600" fill="#d9d6f5" letter-spacing="1.2">OPEN TO OPPORTUNITIES</text>
+
+      <text x="62" y="158" font-size="78" font-weight="800" fill="#ffffff" letter-spacing="-2">Sonu Raj</text>
+      <rect x="64" y="176" width="96" height="5" rx="2.5" fill="url(#accent)"/>
+
+      <text x="64" y="216" font-size="22" font-weight="600" fill="url(#accent)">Flutter Developer  ·  Mobile Engineer  ·  Open Source Author</text>
+
+      <g font-size="14" font-weight="600" fill="#e6e3ff">
+        <rect x="64" y="244" width="78" height="32" rx="16" fill="#667eea" fill-opacity="0.18" stroke="#667eea" stroke-opacity="0.55"/>
+        <text x="103" y="265" text-anchor="middle">Flutter</text>
+        <rect x="152" y="244" width="62" height="32" rx="16" fill="#667eea" fill-opacity="0.18" stroke="#667eea" stroke-opacity="0.55"/>
+        <text x="183" y="265" text-anchor="middle">Dart</text>
+        <rect x="224" y="244" width="66" height="32" rx="16" fill="#9f7aea" fill-opacity="0.18" stroke="#9f7aea" stroke-opacity="0.55"/>
+        <text x="257" y="265" text-anchor="middle">BLoC</text>
+        <rect x="300" y="244" width="160" height="32" rx="16" fill="#9f7aea" fill-opacity="0.18" stroke="#9f7aea" stroke-opacity="0.55"/>
+        <text x="380" y="265" text-anchor="middle">Clean Architecture</text>
+        <rect x="470" y="244" width="90" height="32" rx="16" fill="#f093fb" fill-opacity="0.16" stroke="#f093fb" stroke-opacity="0.5"/>
+        <text x="515" y="265" text-anchor="middle">Fintech</text>
+        <rect x="570" y="244" width="118" height="32" rx="16" fill="#f093fb" fill-opacity="0.16" stroke="#f093fb" stroke-opacity="0.5"/>
+        <text x="629" y="265" text-anchor="middle">Open Source</text>
+      </g>
+    </g>
+
+    <!-- right: phone with a network inspector -->
+    <g transform="translate(905 34)">
+      <rect x="-6" y="-6" width="212" height="330" rx="34" fill="url(#phone)" opacity="0.9"/>
+      <rect x="-3" y="-3" width="206" height="324" rx="31" fill="#0b0c1a"/>
+      <rect x="70" y="8" width="60" height="8" rx="4" fill="#23243a"/>
+      <text x="18" y="46" class="sans" font-size="15" font-weight="700" fill="#ffffff">Netoscope</text>
+      <circle class="pulse" cx="180" cy="41" r="4" fill="#4ade80"/>
+      <rect x="18" y="58" width="164" height="1" fill="#ffffff" opacity="0.1"/>
+
+      <g class="mono" font-size="10.5">
+        <g class="row">
+          <rect x="14" y="68" width="172" height="34" rx="8" fill="#ffffff" fill-opacity="0.05"/>
+          <rect x="22" y="77" width="34" height="16" rx="4" fill="#4ade80" fill-opacity="0.2"/>
+          <text x="39" y="89" text-anchor="middle" fill="#4ade80" font-weight="700">GET</text>
+          <text x="64" y="89" fill="#c9c6e8">/wallet</text>
+          <text x="178" y="89" text-anchor="end" fill="#4ade80">200</text>
+        </g>
+        <g class="row r2">
+          <rect x="14" y="108" width="172" height="34" rx="8" fill="#ffffff" fill-opacity="0.05"/>
+          <rect x="22" y="117" width="34" height="16" rx="4" fill="#9f7aea" fill-opacity="0.25"/>
+          <text x="39" y="129" text-anchor="middle" fill="#c4a8ff" font-weight="700">POST</text>
+          <text x="64" y="129" fill="#c9c6e8">/checkout</text>
+          <text x="178" y="129" text-anchor="end" fill="#4ade80">201</text>
+        </g>
+        <g class="row r3">
+          <rect x="14" y="148" width="172" height="34" rx="8" fill="#ffffff" fill-opacity="0.05"/>
+          <rect x="22" y="157" width="34" height="16" rx="4" fill="#4ade80" fill-opacity="0.2"/>
+          <text x="39" y="169" text-anchor="middle" fill="#4ade80" font-weight="700">GET</text>
+          <text x="64" y="169" fill="#c9c6e8">/kyc/status</text>
+          <text x="178" y="169" text-anchor="end" fill="#4ade80">200</text>
+        </g>
+        <g class="row r4">
+          <rect x="14" y="188" width="172" height="34" rx="8" fill="#ffffff" fill-opacity="0.05"/>
+          <rect x="22" y="197" width="34" height="16" rx="4" fill="#667eea" fill-opacity="0.28"/>
+          <text x="39" y="209" text-anchor="middle" fill="#9db0ff" font-weight="700">WS</text>
+          <text x="64" y="209" fill="#c9c6e8">/live</text>
+          <text x="178" y="209" text-anchor="end" fill="#9db0ff">open</text>
+        </g>
+        <g class="row r5">
+          <rect x="14" y="228" width="172" height="34" rx="8" fill="#ffffff" fill-opacity="0.05"/>
+          <rect x="22" y="237" width="34" height="16" rx="4" fill="#f87171" fill-opacity="0.22"/>
+          <text x="39" y="249" text-anchor="middle" fill="#f87171" font-weight="700">PUT</text>
+          <text x="64" y="249" fill="#c9c6e8">/profile</text>
+          <text x="178" y="249" text-anchor="end" fill="#f87171">401</text>
+        </g>
+      </g>
+    </g>
+
+    <rect x="0" y="315" width="1200" height="5" fill="url(#accent)"/>
+  </g>
+</svg>
