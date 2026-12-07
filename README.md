@@ -1,251 +1,240 @@
-&#x20;\<p align="center">
-&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:667eea,50:764ba2,100\:f093fb&height=180&section=header&text=Sonu%20Raj&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Flutter%20Developer%20%7C%20Mobile%20Engineer%20%7C%20Open%20Source%20Contributor&descAlignY=55&descSize=16](https://capsule-render.vercel.app/api?type=waving\&color=0:667eea,50:764ba2,100\:f093fb\&height=180\&section=header\&text=Sonu%20Raj\&fontSize=50\&fontColor=ffffff\&animation=fadeIn\&fontAlignY=35\&desc=Flutter%20Developer%20%7C%20Mobile%20Engineer%20%7C%20Open%20Source%20Contributor\&descAlignY=55\&descSize=16)"/>
-\</p>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:667eea,50:764ba2,100:f093fb&height=180&section=header&text=Sonu%20Raj&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Flutter%20Developer%20%7C%20Mobile%20Engineer%20%7C%20Open%20Source%20Author&descAlignY=55&descSize=16" alt="Sonu Raj – Flutter Developer"/>
+</p>
 
-\<p align="center">
-&#x20; \<a href="[https://www.linkedin.com/in/sonu-raj-5142a0185](https://www.linkedin.com/in/sonu-raj-5142a0185)">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/>
-&#x20; \</a>
-&#x20; \<a href="mailto\:sonuraj909\@gmail.com">
-&#x20;   \<img src="[https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)"/>
-&#x20; \</a>
-&#x20; \<a href="[https://github.com/sonuraj909](https://github.com/sonuraj909)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>
-&#x20; \</a>
-&#x20; \<a href="[https://pub.dev/packages/netoscope](https://pub.dev/packages/netoscope)">
-&#x20;   \<img src="[https://img.shields.io/badge/pub.dev-Netoscope-0175C2?style=for-the-badge&logo=dart&logoColor=white](https://img.shields.io/badge/pub.dev-Netoscope-0175C2?style=for-the-badge\&logo=dart\&logoColor=white)"/>
-&#x20; \</a>
-\</p>
+<h3 align="center">I build production Flutter apps for fintech, retail and enterprise teams, and open-source tools for the developers who ship them.</h3>
+
+<p align="center">
+  📍 Kerala, India &nbsp;•&nbsp; 💼 Associate Software Developer @ Zarthi &nbsp;•&nbsp; 📦 Creator of <a href="https://pub.dev/packages/netoscope">Netoscope</a>
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/sonu-raj-5142a0185"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:sonuraj909@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://github.com/sonuraj909"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+  <a href="https://pub.dev/packages/netoscope"><img src="https://img.shields.io/badge/pub.dev-Netoscope-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="Netoscope on pub.dev"/></a>
+</p>
 
 ---
 
-## 👨‍💻 About Me
+## 👋 About
 
-I'm **Sonu Raj**, a Flutter Developer with approximately 3 years of professional experience building scalable, high-performance cross-platform mobile applications.
+I'm a Flutter developer with around 3 years of professional experience building cross-platform mobile apps across **fintech, retail, e-commerce, real estate and enterprise B2B**.
 
-I work across fintech, e-commerce, retail, real estate, and enterprise B2B applications, with a strong focus on Clean Architecture, BLoC state management, REST API integration, and maintainable code.
+My work centres on **Clean Architecture**, **BLoC**, well-defined API contracts and tested code, so that features stay easy to change long after they ship. I have taken apps through the full cycle: architecture, payments, KYC, deep linking, push notifications, CI/CD and store release.
 
-I also enjoy building developer tools and contributing to the Flutter ecosystem. I'm the creator of **Netoscope**, an open-source Flutter network logger and HTTP inspector published on pub.dev.
+Outside client work I build developer tooling. I'm the author of **Netoscope**, an open-source network inspector for Flutter published on pub.dev.
 
-```dart
-class SonuRaj extends FlutterDeveloper {
-  final String location = "Kerala, India 🇮🇳";
-  final String experience = "3 Years";
+### At a glance
 
-  final List<String> expertise = [
-    "Flutter & Dart",
-    "Clean Architecture",
-    "BLoC State Management",
-    "REST API Integration",
-    "Fintech & Enterprise Apps",
-    "Open Source Development",
-  ];
+| | |
+| --- | --- |
+| 🧭 **Focus** | Flutter & Dart, Clean Architecture, BLoC |
+| 🏦 **Domains** | Fintech, retail, e-commerce, real estate, enterprise B2B |
+| 💳 **Payments** | Razorpay, Cashfree, wallet and gift redemption flows |
+| 🚢 **Delivery** | Jenkins CI/CD, Google Play Console, App Store Connect |
+| 🧪 **Quality** | Unit, widget and integration testing |
+| 🌱 **Exploring** | Native iOS with SwiftUI, AI-powered mobile features, developer tools |
 
-  final List<String> currentlyExploring = [
-    "Native iOS Development",
-    "SwiftUI",
-    "Developer Tools",
-    "AI Integration",
-  ];
+---
 
-  String get philosophy =>
-      "Building reliable software, one meaningful feature at a time.";
-}
+## 🚀 Featured Open Source
+
+### 🔍 Netoscope — Network Logger & HTTP Inspector for Flutter
+
+<p>
+  <a href="https://pub.dev/packages/netoscope"><img src="https://img.shields.io/pub/v/netoscope?label=pub.dev&color=0175C2&logo=dart" alt="pub version"/></a>
+  <a href="https://pub.dev/packages/netoscope/score"><img src="https://img.shields.io/pub/likes/netoscope?color=764ba2" alt="pub likes"/></a>
+  <a href="https://pub.dev/packages/netoscope/score"><img src="https://img.shields.io/pub/points/netoscope?color=667eea" alt="pub points"/></a>
+  <a href="https://github.com/sonuraj909/netoscope"><img src="https://img.shields.io/github/stars/sonuraj909/netoscope?style=social" alt="GitHub stars"/></a>
+</p>
+
+An in-app network debugging toolkit that lets Flutter developers inspect, replay and analyse their app's traffic without leaving the device.
+
+| Capability | What it does |
+| --- | --- |
+| 🌐 **Multi-protocol** | HTTP via Dio and `package:http`, plus WebSocket, GraphQL, SSE, gRPC and MQTT monitoring |
+| 🔐 **Safe by default** | Automatic sensitive-data redaction and debug-only logging |
+| 🔍 **Diagnostics** | Duplicate request and N+1 detection, statistics and a request timeline |
+| 🔄 **Workflow** | Request replay and side-by-side comparison |
+| 📦 **Export** | JSON and HAR |
+
+```bash
+flutter pub add netoscope
 ```
 
-## 💼 Professional Experience
+**Stack:** `Flutter` `Dart` `Dio` `HTTP` `Clean Architecture`
+&nbsp;•&nbsp; [pub.dev](https://pub.dev/packages/netoscope) &nbsp;•&nbsp; [Source](https://github.com/sonuraj909/netoscope)
 
-### 🏢 Zarthi Pvt Ltd
+---
 
-**Associate Software Developer** | September 2025 – Present
+## 💼 Experience
 
-- Developing and maintaining cross-platform Flutter applications.
-- Implementing scalable application architecture using BLoC.
-- Building reusable UI components and integrating REST APIs.
-- Writing unit and widget tests.
-- Working with Jenkins CI/CD and application releases.
-- Collaborating with product and QA teams in Agile sprints.
+### Associate Software Developer — Zarthi Pvt Ltd
+<sub>September 2025 – Present</sub>
 
-### 🏢 Tisser Technologies
+- Build and maintain cross-platform Flutter applications on a BLoC-based architecture.
+- Design reusable UI components and integrate REST APIs.
+- Write unit and widget tests as part of feature delivery.
+- Manage builds and releases through Jenkins CI/CD.
+- Work with product and QA in Agile sprints.
 
-**Mobile App Developer** | October 2024 – May 2025
+### Mobile App Developer — Tisser Technologies
+<sub>October 2024 – May 2025</sub>
 
-- Developed cross-platform mobile applications using Flutter.
+- Delivered cross-platform mobile applications in Flutter with GetX state management.
+- Implemented Firebase Authentication and responsive UI across screen sizes.
+
+### Software Developer (Flutter) — Gravity Intelligent Solutions
+<sub>August 2023 – August 2024</sub>
+
+- Developed Flutter e-commerce applications using Provider for state management.
 - Implemented Firebase Authentication.
-- Managed application state using GetX.
-- Developed responsive UI and application functionality.
-
-### 🏢 Gravity Intelligent Solutions
-
-**Software Developer | Flutter Developer** | August 2023 – August 2024
-
-- Developed Flutter-based e-commerce applications.
-- Implemented Firebase Authentication.
-- Used Provider for state management.
-- Contributed to IT auditing alongside software development responsibilities.
+- Supported IT auditing alongside development work.
 
 ---
 
-## 🛠️ Technical Skills
+## 📱 Selected Projects
 
-\<p align="center">   \<img src="[https://skillicons.dev/icons?i=flutter,dart,firebase,python,react,typescript,javascript,html,css,git,github,figma&perline=6](https://skillicons.dev/icons?i=flutter,dart,firebase,python,react,typescript,javascript,html,css,git,github,figma\&perline=6)"/> \</p>
+| Project | Domain | Highlights | Stack |
+| --- | --- | --- | --- |
+| ☕ **Third Wave Coffee (TWC)** | Retail | Wallet, checkout and gift redemption; monolith-to-microservices migration | Flutter, BLoC, Clean Architecture |
+| 💰 **KVR** | Fintech | KYC workflows, payment gateway, FCM, deep linking | Flutter, BLoC, Firebase |
+| 🏢 **CE Smart PRO** | Enterprise B2B | 21-endpoint Sell module API contract, Cashfree, App Store compliance | Flutter, BLoC, Dio, OpenAPI 3.1 |
+| 🌳 **Kerala Forest Ecotourism** | Government / Travel | Trekking, boating and camp booking with e-tickets | Flutter, Laravel, Razorpay |
+| 🏠 **Dar Al Safwa** | Real estate | Bilingual Arabic/English, tenancy management | Flutter, GetX |
+| 🔬 **LQMS** | Healthcare / Compliance | Laboratory quality workflows with local persistence | Flutter, Hive |
 
-| Category           | Technologies                                      |
-| ------------------ | ------------------------------------------------- |
-| Languages          | Dart, JavaScript, TypeScript, Python              |
-| Mobile Development | Flutter, Dart, SwiftUI (Exploring)                |
-| Frontend           | React.js, HTML5, CSS3, SCSS                       |
-| State Management   | BLoC, Provider, GetX                              |
-| Architecture       | Clean Architecture, MVVM, Use Case Pattern        |
-| Networking         | REST APIs, Dio, Retrofit, OpenAPI 3.1             |
-| Backend & Services | Firebase, Firestore, FCM, Laravel, Django         |
-| Database & Storage | Hive, SharedPreferences                           |
-| Testing            | Unit Testing, Widget Testing, Integration Testing |
-| CI/CD & Tools      | Jenkins, Git, GitHub, Bitbucket, Jira, Postman    |
-| Payments           | Razorpay, Cashfree                                |
-| Deployment         | Google Play Console, App Store Connect            |
+<details>
+<summary><b>☕ Third Wave Coffee — Retail mobile app</b></summary>
+<br/>
 
----
-
-## 🚀 Open Source Projects
-
-### 🔍 Netoscope — Flutter Network Logger & HTTP Inspector
-
-\<p align="center">   \<a href="[https://pub.dev/packages/netoscope](https://pub.dev/packages/netoscope)">     \<img src="[https://img.shields.io/pub/v/netoscope?label=pub.dev&color=0175C2&logo=dart](https://img.shields.io/pub/v/netoscope?label=pub.dev\&color=0175C2\&logo=dart)"/>   \</a>   \<a href="[https://github.com/sonuraj909/netoscope](https://github.com/sonuraj909/netoscope)">     \<img src="[https://img.shields.io/github/stars/sonuraj909/netoscope?style=social](https://img.shields.io/github/stars/sonuraj909/netoscope?style=social)"/>   \</a>   \<img src="[https://img.shields.io/badge/Platform-Flutter-blue?logo=flutter](https://img.shields.io/badge/Platform-Flutter-blue?logo=flutter)"/> \</p>
-
-**Netoscope** is an open-source network debugging and HTTP inspection package built for Flutter developers.
-
-It helps developers monitor application network traffic, inspect requests and responses, troubleshoot API issues, and analyze application networking directly inside their apps.
-
-**Key Features:**
-
-- 🌐 HTTP inspection with Dio and `package:http`.
-- 🔌 WebSocket, GraphQL, SSE, gRPC and MQTT monitoring.
-- 🔐 Automatic sensitive-data redaction.
-- 📊 Network statistics and request timeline.
-- 🔍 Duplicate request and N+1 detection.
-- 🔄 Request replay and comparison.
-- 📦 JSON and HAR export.
-- 🛠️ In-app network inspector.
-- ⚡ Debug-only logging by default.
-
-**Tech Stack:** `Flutter` `Dart` `Dio` `HTTP` `Clean Architecture`
-
-**Package:** [https://pub.dev/packages/netoscope](https://pub.dev/packages/netoscope)
-
-**Source Code:** [https://github.com/sonuraj909/netoscope](https://github.com/sonuraj909/netoscope)
-
----
-
-## 💼 Featured Professional Projects
-
-### ☕ TWC – Third Wave Coffee
-
-**Retail Mobile Application**
-
-- Developed wallet features using the Strategy design pattern.
+- Built wallet features using the Strategy design pattern.
 - Integrated wallet checkout APIs and gift redemption.
 - Implemented BLoC state management.
-- Contributed to migration from monolithic to microservices architecture.
+- Contributed to the migration from a monolith to microservices.
 - Wrote unit tests with high code coverage.
 
 `Flutter` `Dart` `BLoC` `Clean Architecture` `REST APIs`
+</details>
 
-### 💰 KVR – Fintech Mobile Application
+<details>
+<summary><b>💰 KVR — Fintech mobile app</b></summary>
+<br/>
 
-- Developed reusable custom UI components.
 - Implemented KYC verification workflows.
 - Integrated payment gateway functionality.
-- Implemented Firebase Cloud Messaging.
-- Worked on deep linking, API integration and performance improvements.
-- Published application releases through Google Play Console.
+- Built reusable custom UI components.
+- Added Firebase Cloud Messaging and deep linking.
+- Worked on API integration and performance improvements.
+- Published releases through Google Play Console.
 
 `Flutter` `Dart` `BLoC` `Firebase FCM` `REST APIs`
+</details>
 
-### 🏢 CE Smart PRO – B2B Enterprise Application
+<details>
+<summary><b>🏢 CE Smart PRO — B2B enterprise app</b></summary>
+<br/>
 
-- Developed and maintained Profile, Subscription, Financials/PDC and Sell modules.
+- Developed and maintained the Profile, Subscription, Financials/PDC and Sell modules.
 - Implemented a 21-endpoint REST API contract for the Sell module.
-- Used Dio, BLoC and Use Case abstractions.
-- Integrated Cashfree payment gateway.
+- Structured the data layer with Dio, BLoC and Use Case abstractions.
+- Integrated the Cashfree payment gateway.
 - Implemented custom deep linking.
-- Worked on App Store distribution and compliance issues.
+- Handled App Store distribution and compliance issues.
 
 `Flutter` `Dart` `BLoC` `Dio` `OpenAPI 3.1` `Cashfree`
+</details>
 
-### 🌳 Kerala Forest Ecotourism – Booking Application
+<details>
+<summary><b>🌳 Kerala Forest Ecotourism — Booking app</b></summary>
+<br/>
 
-- Developed a mobile booking platform for Kerala Forest Department.
+- Built a mobile booking platform for the Kerala Forest Department.
 - Enabled booking for trekking, boating and nature camp experiences.
-- Integrated Razorpay payment gateway.
+- Integrated the Razorpay payment gateway.
 - Implemented booking history and e-ticket generation.
 
 `Flutter` `Laravel` `Razorpay` `REST APIs`
+</details>
 
-### 🏠 Dar Al Safwa – Real Estate Application
+<details>
+<summary><b>🏠 Dar Al Safwa — Real estate app</b></summary>
+<br/>
 
-- Developed a bilingual Arabic and English real estate application.
-- Implemented property browsing and booking functionality.
+- Built a bilingual Arabic and English real estate application.
+- Implemented property browsing and booking.
 - Built tenancy management and agent communication features.
 - Implemented localization using GetX.
 
 `Flutter` `Dart` `GetX` `REST APIs`
+</details>
 
-### 🔬 LQMS – Laboratory Quality Management System
+<details>
+<summary><b>🔬 LQMS — Laboratory Quality Management System</b></summary>
+<br/>
 
-- Developed mobile workflows for laboratory quality compliance.
+- Built mobile workflows for laboratory quality compliance.
 - Integrated REST APIs.
 - Implemented local persistence using Hive and SharedPreferences.
 
 `Flutter` `Dart` `Hive` `SharedPreferences`
+</details>
 
 ---
 
-## 📊 GitHub Analytics
+## 🛠️ Tech Stack
 
-\<p align="center">   \<img height="180em" src="[https://github-readme-stats.vercel.app/api?username=sonuraj909&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=764ba2&icon_color=667eea&text_color=ffffff](https://github-readme-stats.vercel.app/api?username=sonuraj909\&show_icons=true\&theme=tokyonight\&hide_border=true\&bg_color=0D1117\&title_color=764ba2\&icon_color=667eea\&text_color=ffffff)"/>   \<img height="180em" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=sonuraj909&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=764ba2&text_color=ffffff](https://github-readme-stats.vercel.app/api/top-langs/?username=sonuraj909\&layout=compact\&theme=tokyonight\&hide_border=true\&bg_color=0D1117\&title_color=764ba2\&text_color=ffffff)"/> \</p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=flutter,dart,firebase,swift,python,react,typescript,javascript,html,css,git,github,figma&perline=13" alt="Tech stack icons"/>
+</p>
 
-\<p align="center">
-&#x20; \<img src="[https://github-readme-streak-stats.herokuapp.com/?user=sonuraj909&theme=tokyonight&hide_border=true&background=0D1117&ring=764ba2&fire=f093fb&currStreakLabel=667eea](https://github-readme-streak-stats.herokuapp.com/?user=sonuraj909\&theme=tokyonight\&hide_border=true\&background=0D1117\&ring=764ba2\&fire=f093fb\&currStreakLabel=667eea)"/>
-\</p>
+| Area | Tools |
+| --- | --- |
+| **Mobile** | Flutter, Dart, SwiftUI (exploring) |
+| **Architecture** | Clean Architecture, MVVM, Use Case pattern |
+| **State management** | BLoC, Provider, GetX |
+| **Networking** | REST APIs, Dio, Retrofit, OpenAPI 3.1 |
+| **Backend & services** | Firebase, Firestore, FCM, Laravel, Django |
+| **Storage** | Hive, SharedPreferences |
+| **Payments** | Razorpay, Cashfree |
+| **Testing** | Unit, widget and integration testing |
+| **CI/CD & tooling** | Jenkins, Git, GitHub, Bitbucket, Jira, Postman |
+| **Release** | Google Play Console, App Store Connect |
+| **Also worked with** | JavaScript, TypeScript, Python, React.js, HTML5, CSS3, SCSS |
+
+---
+
+## 📊 GitHub Activity
+
+<p align="center">
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=sonuraj909&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=764ba2&icon_color=667eea&text_color=ffffff" alt="GitHub stats"/>
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sonuraj909&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=764ba2&text_color=ffffff" alt="Top languages"/>
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=sonuraj909&theme=tokyonight&hide_border=true&background=0D1117&ring=764ba2&fire=f093fb&currStreakLabel=667eea" alt="GitHub streak"/>
+</p>
 
 ---
 
 ## 🎓 Education
 
-**BTech – Computer Science and Engineering**
-
-APJ Abdul Kalam Technological University
-
-CGPA: 6.53 / 10
+**B.Tech, Computer Science and Engineering** — APJ Abdul Kalam Technological University
 
 ---
 
-## 🌱 Currently Exploring
+## 🤝 Let's Connect
 
-- Native iOS development with SwiftUI.
-- AI-powered mobile application development.
-- Advanced Flutter architecture and performance.
-- Open-source package development.
-- Developer productivity tools.
+I'm open to Flutter and mobile engineering roles, collaborations and open-source contributions.
 
----
+<p align="center">
+  <a href="mailto:sonuraj909@gmail.com">📧 sonuraj909@gmail.com</a> &nbsp;•&nbsp;
+  <a href="https://www.linkedin.com/in/sonu-raj-5142a0185">💼 LinkedIn</a> &nbsp;•&nbsp;
+  <a href="https://github.com/sonuraj909">🐙 GitHub</a> &nbsp;•&nbsp;
+  <a href="https://pub.dev/packages/netoscope">📦 Netoscope</a>
+</p>
 
-## 🤝 Let's Connect!
-
-I'm open to interesting opportunities, collaborations, and open-source contributions.
-
-\<p align="center">
-&#x20; \<a href="mailto\:sonuraj909\@gmail.com">📧 Email\</a> •
-&#x20; \<a href="[https://www.linkedin.com/in/sonu-raj-5142a0185](https://www.linkedin.com/in/sonu-raj-5142a0185)">💼 LinkedIn\</a> •
-&#x20; \<a href="[https://github.com/sonuraj909](https://github.com/sonuraj909)">🐙 GitHub\</a> •
-&#x20; \<a href="[https://pub.dev/packages/netoscope](https://pub.dev/packages/netoscope)">📦 Netoscope\</a>
-\</p>
-
-\<p align="center">
-&#x20; \<i>"Building things that solve real problems and make developers' lives easier."\</i>
-\</p>
-
-\<p align="center">
-&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:667eea,50:764ba2,100\:f093fb&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:667eea,50:764ba2,100\:f093fb\&height=100\&section=footer)"/>
-\</p>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:667eea,50:764ba2,100:f093fb&height=100&section=footer" alt=""/>
+</p>
