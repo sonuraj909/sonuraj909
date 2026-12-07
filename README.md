@@ -43,10 +43,9 @@ Outside client work I build developer tooling. I'm the author of **Netoscope**, 
 ### 🔍 Netoscope — Network Logger & HTTP Inspector for Flutter
 
 <p>
-  <a href="https://pub.dev/packages/netoscope"><img src="https://img.shields.io/pub/v/netoscope?label=pub.dev&color=0175C2&logo=dart" alt="pub version"/></a>
-  <a href="https://pub.dev/packages/netoscope/score"><img src="https://img.shields.io/pub/likes/netoscope?color=764ba2" alt="pub likes"/></a>
-  <a href="https://pub.dev/packages/netoscope/score"><img src="https://img.shields.io/pub/points/netoscope?color=667eea" alt="pub points"/></a>
-  <a href="https://github.com/sonuraj909/netoscope"><img src="https://img.shields.io/github/stars/sonuraj909/netoscope?style=social" alt="GitHub stars"/></a>
+  <a href="https://pub.dev/packages/netoscope"><img src="https://img.shields.io/badge/pub.dev-netoscope-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="Netoscope on pub.dev"/></a>
+  <a href="https://github.com/sonuraj909/netoscope"><img src="https://img.shields.io/badge/Source-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="Source on GitHub"/></a>
+  <img src="https://img.shields.io/badge/Platform-Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Platform: Flutter"/>
 </p>
 
 An in-app network debugging toolkit that lets Flutter developers inspect, replay and analyse their app's traffic without leaving the device.
